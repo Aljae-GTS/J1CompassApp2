@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "130542115650",
+    "project_id": "j1compass-app-35b49",
+    "storage_bucket": "j1compass-app-35b49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:130542115650:android:c4c9b5b4ab343afde1c6db",
+        "android_client_info": {
+          "package_name": "com.example.j1compassapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "130542115650-cdaov48s9dlao7aht4n9f74ff7959i7e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPfLtsq7uJwNUouGOwiINsLEub_G2uqQs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "130542115650-cdaov48s9dlao7aht4n9f74ff7959i7e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
